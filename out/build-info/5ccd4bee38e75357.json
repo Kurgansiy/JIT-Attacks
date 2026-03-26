@@ -1,0 +1,1 @@
+{"id":"5ccd4bee38e75357","source_id_to_path":{"0":"contracts/hooks/BaseJitDefenseHook.sol","1":"contracts/interfaces/IJitDefenseHook.sol","2":"contracts/interfaces/IPoolManager.sol","3":"contracts/libraries/JitDetectionLibrary.sol","4":"contracts/libraries/SimulationData.sol","5":"test/BaseJitDefenseHookTest.t.sol"},"language":"Solidity"}
